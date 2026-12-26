@@ -1,0 +1,16 @@
+node_modules/
+build/
+target/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded album covers
+my-app/public/images/album/cover-*
+
+.idea/
+.vscode/
+*.iml
+.DS_Store
